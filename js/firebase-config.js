@@ -1,15 +1,16 @@
 /* =========================================================
    FIREBASE CONFIGURATION (NagorikBondhu v5.0)
    Compat v10 setup for static HTML/JS + Vercel
+   Project: nagorikbondhu-4d09e
    ========================================================= */
 const firebaseConfig = {
-  apiKey: "AIzaSyCHmRHx7e8ipmXghO4ud-mDkg56cn7P3fk",
-  authDomain: "nagorikbondhu.firebaseapp.com",
-  projectId: "nagorikbondhu",
-  storageBucket: "nagorikbondhu.firebasestorage.app",
-  messagingSenderId: "256865480964",
-  appId: "1:256865480964:web:0b3c8cb5e24f8c5f322051",
-  measurementId: "G-YVMMJPH3DH"
+  apiKey: "AIzaSyAzJ6s_CSpgPwUjT4QJzheyU8ybcvBcr4I",
+  authDomain: "nagorikbondhu-4d09e.firebaseapp.com",
+  projectId: "nagorikbondhu-4d09e",
+  storageBucket: "nagorikbondhu-4d09e.firebasestorage.app",
+  messagingSenderId: "934135338977",
+  appId: "1:934135338977:web:af6d19c8f06e2bee4fa4a0",
+  measurementId: "G-ZYZNC4T6R1"
 };
 
 window.IS_FIREBASE_CONFIGURED =
